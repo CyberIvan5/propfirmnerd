@@ -44,7 +44,7 @@
    "drawdown_type": "EOD trailing",
    "daily_loss_limit_50k": 1000,
    "consistency_rule": "50% on the sim funded account",
-   "min_trading_days": null,
+   "min_trading_days": 1,
    "max_contracts_50k": null,
    "profit_split": "80/20",
    "payout_frequency": "Every 48 hours once eligible",
@@ -84,7 +84,7 @@
    "name": "Rapid EOD",
    "steps": "1-step",
    "billing": "one-time",
-   "price_50k_list": 225,
+   "price_50k_list": 275,
    "price_50k_currency": "USD",
    "activation_fee_50k": 0,
    "reset_fee_50k": null,
@@ -170,6 +170,11 @@
    "date": "2026-07/2026-09",
    "change": "Builder plan and Rapid EOD plan (50K, then 25K) launched (reported by a third-party tracker)",
    "source": "https://www.eltraderfinanciado.com/en/news/myfundedfutures"
+  },
+  {
+   "date": "2026-11",
+   "change": "Rapid EOD 50K list price raised from $225 to $275 for new purchases (existing accounts keep their price); optional daily-loss-limit version added",
+   "source": "https://help.myfundedfutures.com/en/articles/18337038"
   }
  ],
  "pros": [
@@ -301,7 +306,7 @@
   "50K prices for all four plans confirmed by selecting 50K on myfundedfutures.com on 2026-10-16.",
   "Pro payout cap wording inconsistent on the plan page ('$100,000 per payout cycle' vs '$100,000 total sim-funded payouts per user'); help center says per user"
  ],
- "checked": "2026-11-09",
+ "checked": "2026-11-30",
  "link": "https://myfundedfutures.com/",
  "facets": {
   "market": "futures",

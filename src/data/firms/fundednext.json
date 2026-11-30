@@ -88,7 +88,7 @@
    "name": "FundedNext Futures Rapid Pro",
    "steps": "1-step",
    "billing": "one-time",
-   "price_50k_list": 299.98,
+   "price_50k_list": 299.99,
    "price_50k_currency": "USD",
    "activation_fee_50k": null,
    "reset_fee_50k": 172.99,
@@ -102,7 +102,7 @@
    "profit_split": "90%",
    "payout_frequency": "every 3 days once eligible",
    "payout_rules_note": "50K: minimum withdrawal $250, max $1,000 per cycle for withdrawals 1-3 and $1,250 for withdrawals 4-5, at least $500 profit in the cycle, no buffer. Account concludes after 5 Performance Rewards. Live review after 15 rewards across the trader profile (not guaranteed). Optional $1,000 daily-loss-limit add-on lowers the price. A Rapid Daily variant has daily payouts and a $1,000 DLL.",
-   "notes": "With code RAPID the 50K costs $149.99 on the first purchase and $174.99 on repeat purchases (product page and help center, seen 2026-11-16). The list price is $299.99 on the product page and in the rules article but $299.98 in the help-center price article. Overnight holding is not allowed on futures. Flex (cheaper: 50K list $141.99, $1,500 EOD drawdown, $2,500 target, 95% split, 5-day payouts, $1,500 cap) is also sold."
+   "notes": "With code RAPID the 50K costs $149.99 on the first purchase and $174.99 on repeat purchases (product page and help center, seen 2026-11-16). The list price is $299.99 on the product page, in the rules article and (since 2026-11-30) in the help-center price article, which earlier showed $299.98. Overnight holding is not allowed on futures. Flex (cheaper: 50K list $141.99, $1,500 EOD drawdown, $2,500 target, 95% split, 5-day payouts, $1,500 cap) is also sold."
   }
  ],
  "news_trading": "CFD: allowed in challenge phases; on funded accounts, profits from trades within ±5 minutes of high-impact news on correlated pairs count at only 40% (losses count in full). Futures: Flex page says news trading is allowed",
@@ -211,7 +211,7 @@
   },
   {
    "url": "https://fundednext.com/futures/rapid",
-   "supports": "Rapid 50K price $159.99/$299.98, rules, code RAPID"
+   "supports": "Rapid 50K rules, code RAPID (current 50K prices: see help article 17228899)"
   },
   {
    "url": "https://fundednext.com/futures/flex",
@@ -312,6 +312,10 @@
   {
    "url": "https://help.fundednext.com/en/articles/13349186-fundednext-pro-the-scale-up-program",
    "supports": "Scale-Up up to $4 million"
+  },
+  {
+   "url": "https://helpfutures.fundednext.com/en/articles/17228899-what-are-the-available-account-sizes-and-their-prices-in-fundednext-futures",
+   "supports": "Rapid Pro 50K $299.99 base / $149.99 first purchase / $174.99 recurring (2026-11-30)"
   }
  ],
  "uncertain": [

@@ -120,9 +120,9 @@
  "current_public_promo": {
   "code": "BLACK",
   "discount": "35% off",
-  "applies_to": "Shown on the checkout banner ('35% OFF • LIMITED OFFER') and homepage pricing; scope and end date not stated. GUARD30 (30% off all CFD and futures accounts) is also shown",
-  "source_url": "https://checkout.blueguardian.com/",
-  "seen": "2026-11-23",
+  "applies_to": "All accounts, CFDs & Futures ('Save 35% with code BLACK'); no end date shown. Multi-account bundles get 35-50% off without a code",
+  "source_url": "https://blueguardian.com/forex",
+  "seen": "2026-11-30",
   "black_friday": true
  },
  "affiliate_program": {

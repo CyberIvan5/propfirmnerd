@@ -56,12 +56,11 @@
  "payout_methods": [],
  "path_to_live": null,
  "current_public_promo": {
-  "code": "BF22",
-  "discount": "22% off",
-  "applies_to": "All accounts (Black Friday sale banner on FundingPips' homepage; no end date shown)",
+  "code": "HELLO",
+  "discount": "20% off",
+  "applies_to": "First purchase only (homepage banner; the Black Friday code BF22 is no longer shown)",
   "source_url": "https://fundingpips.com/",
-  "seen": "2026-11-25",
-  "black_friday": true
+  "seen": "2026-11-30"
  },
  "affiliate_program": {
   "exists": true,

@@ -110,7 +110,7 @@
  "us_residents_accepted": null,
  "restricted_countries_note": "Restricted: Cuba, Iran, Syria, Vietnam, Kenya, Albania, Algeria, North Korea, Senegal, Myanmar, Russia, Belarus, Sudan, South Sudan, Venezuela, Crimea, Donetsk, Luhansk. The United States is not on the list, but no official page explicitly says US residents are accepted.",
  "payout_methods": [
-  "Crypto (under $5,000)",
+  "Crypto (under $1,000)",
   "Rise (bank transfer or crypto, $500 and above)"
  ],
  "path_to_live": null,
