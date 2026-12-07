@@ -113,12 +113,11 @@
  ],
  "path_to_live": null,
  "current_public_promo": {
-  "code": "BLACKFRIDAY",
-  "discount": "75% off",
-  "applies_to": "Every challenge and account size, all add-ons free (Black Friday 2026, limited time, no end date shown). TRYFT (50% off your first challenge) is still shown too",
-  "source_url": "https://fundingtraders.com/",
-  "seen": "2026-11-30",
-  "black_friday": true
+  "code": "WINTER",
+  "discount": "50% off plus a free matching account",
+  "applies_to": "Challenges (winter buy 1 get 1; Funding Traders gives two different end dates, 13 December and 4 January). TRYFT (50% off your first challenge) is still shown too",
+  "source_url": "https://fundingtraders.com/help/en/articles/13134581-promotions",
+  "seen": "2026-12-07"
  },
  "affiliate_program": {
   "exists": true,

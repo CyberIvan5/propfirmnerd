@@ -92,12 +92,11 @@
  ],
  "path_to_live": null,
  "current_public_promo": {
-  "code": "BF35",
-  "discount": "35% off",
-  "applies_to": "CFD plans (Black Friday; homepage banner and plan pages; no end date shown). Futures: FBF50, 50% off",
+  "code": "CYBER",
+  "discount": "25% off",
+  "applies_to": "CFD plans (Cyber Week; homepage banner and plan pages; no end date shown). Futures: same code CYBER, 40% off",
   "source_url": "https://brightfunded.com/",
-  "seen": "2026-11-30",
-  "black_friday": true
+  "seen": "2026-12-07"
  },
  "affiliate_program": {
   "exists": true,
