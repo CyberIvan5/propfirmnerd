@@ -24,7 +24,7 @@
  ],
  "programs": [
   {
-   "name": "Test (evaluation) to PRO",
+   "name": "Test (evaluation) to PRO, Classic plan",
    "steps": "1-step",
    "billing": "monthly",
    "price_50k_list": 170,
@@ -45,20 +45,18 @@
    "prices_by_size": {
     "25000": 150,
     "50000": 170,
-    "75000": 245,
-    "100000": 330,
-    "150000": 360
+    "150000": 465
    },
    "prices_by_size_ccy": "USD",
-   "prices_by_size_seen": "2026-11-10",
-   "prices_by_size_note": "Per month, plus a one-time $130 PRO activation fee.",
+   "prices_by_size_seen": "2026-12-14",
+   "prices_by_size_note": "Classic plan, per month, plus a one-time $130 PRO activation fee. 75K and 100K are no longer sold. Other plans on 50K: INTRADAY $150, EOD $209 (with a $1,000 daily loss limit).",
    "prices_by_size_monthly": true,
-   "prices_by_size_source": "https://takeprofittrader.com/"
+   "prices_by_size_source": "https://takeprofittraderhelp.zendesk.com/hc/en-us/articles/40866438124957-Classic-Plan-Overview-Specifications"
   }
  ],
  "news_trading": "Restricted: in PRO accounts you must be flat (no positions or open orders) from one minute before to one minute after prohibited events, including FOMC statements, NFP and CPI",
  "ea_bots_allowed": "Not allowed: PRO Account Rules state 'We do not allow any automated or bot trading of any kind'",
- "copy_trading": null,
+ "copy_trading": "Allowed across up to 5 funded accounts",
  "overnight_weekend_holding": null,
  "us_residents_accepted": null,
  "restricted_countries_note": null,
@@ -69,7 +67,7 @@
   "discount": "40% off the Test for life plus no PRO activation fee",
   "applies_to": "Any plan; waives the PRO activation fee (no end date shown)",
   "source_url": "https://takeprofittrader.com/",
-  "seen": "2026-12-07"
+  "seen": "2026-12-14"
  },
  "affiliate_program": {
   "exists": true,
@@ -77,7 +75,13 @@
   "url": "https://takeprofittrader.com/affiliate",
   "notes": "Affiliate page and help-center affiliate articles exist; commission not confirmed."
  },
- "recent_changes_2026": [],
+ "recent_changes_2026": [
+  {
+   "date": "2026-11-23",
+   "change": "Three plans replace the single Test: INTRADAY ($150 on 50K), CLASSIC ($170, the old setup) and EOD ($209, $1,000 daily loss limit). 75K and 100K no longer sold; Classic 150K now $465.",
+   "source": "https://takeprofittrader.com/blog/plans"
+  }
+ ],
  "pros": [
   "No recurring fee after passing; the PRO activation fee is a one-time $130, waived with the firm's own NOFEE40 code.",
   "Withdrawals can start from day one in PRO once the $52,000 buffer is reached (50K).",
@@ -151,7 +155,7 @@
   "founded_year: not stated on the homepage.",
   "affiliate commission: not read."
  ],
- "checked": "2026-11-12",
+ "checked": "2026-12-14",
  "link": "https://takeprofittrader.com/",
  "facets": {
   "market": "futures",
@@ -176,11 +180,11 @@
   "largest_account_program": "Test 150K",
   "max_allocation": null,
   "max_allocation_text": null,
-  "max_accounts": "Test accounts are unlimited. PRO accounts are limited in number; Take Profit Trader's own pages give different limits (3 or 5), so check with support.",
+  "max_accounts": "Test accounts are unlimited; up to 5 funded (PRO) accounts, copy trading allowed.",
   "max_funded_accounts": null,
   "scaling_max": null,
   "scaling_text": "No scaling plan on any account.",
   "currency": "USD",
-  "checked": "2026-11-06"
+  "checked": "2026-12-14"
  }
 }

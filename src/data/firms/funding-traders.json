@@ -95,7 +95,7 @@
    "consistency_rule": "largest profit day must be at most 15% of total profit",
    "min_trading_days": null,
    "max_contracts_50k": null,
-   "profit_split": "100% (help article for accounts bought on or after 2026-10-08); homepage card says 90-100%, Terms of Service say 90% (100% with add-on)",
+   "profit_split": "90% by default, up to 100% with add-ons (help article for accounts bought on or after 2026-10-08)",
    "payout_frequency": "on demand once eligible (help article for accounts from 2026-10-08); Terms of Service and the add-ons article describe a 14-day cycle with an On-Demand add-on",
    "payout_rules_note": "To request a payout the balance must be at least 3.5% above the initial size (3% cushion stays in the account and is not withdrawable; 0.5% withdrawable), consistency score 15% or lower, no open positions. Minimum $200 (Rise) or $50 (USDT-ERC20). Max risk per trade 1% of initial balance ($500 on 50K). Fee is not refundable by default; the help article describes a 200% refund bonus paid with the second payout, and checkout lists '200% Refund Bonus' as a +20% add-on.",
    "notes": "No evaluation. Daily loss 3% of account size from the higher of the day's starting balance or equity. Opening or closing a trade within 5 minutes before or after a high-impact (red folder) release leads to termination (Terms of Service say 10 minutes). Weekend holding allowed per the 2026-10-08 rules (the older General Trading Guidelines required closing before Friday). Terms of Service cap lots at 20 per trade. Checkout (app.fundingtraders.com) lists Instant 50K at $479; homepage shows $479 and $240. Sizes $5K-$400K."
@@ -115,9 +115,9 @@
  "current_public_promo": {
   "code": "WINTER",
   "discount": "50% off plus a free matching account",
-  "applies_to": "Challenges (winter buy 1 get 1; Funding Traders gives two different end dates, 13 December and 4 January). TRYFT (50% off your first challenge) is still shown too",
+  "applies_to": "Challenges (winter buy 1 get 1; Funding Traders gives two different end dates, 13 December and 4 January, and the banner was still live on 14 December). Only WINTER is listed on the promotions page",
   "source_url": "https://fundingtraders.com/help/en/articles/13134581-promotions",
-  "seen": "2026-12-07"
+  "seen": "2026-12-14"
  },
  "affiliate_program": {
   "exists": true,
@@ -269,7 +269,7 @@
   "Promo codes vary over time (on 2026-11-01 the homepage showed HALLOWIN 70% off and TRYFT 50% off a first challenge); accounts covered and expiry not stated",
   "max_contracts: not applicable (CFD lots); Instant capped at 20 lots per trade per Terms"
  ],
- "checked": "2026-11-16",
+ "checked": "2026-12-14",
  "link": "https://fundingtraders.com/?ref=kvc14370673&promo=kvc14370673",
  "facets": {
   "market": "forex",

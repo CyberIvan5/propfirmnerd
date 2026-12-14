@@ -29,7 +29,7 @@
    "price_50k_list": 218,
    "price_50k_currency": "USD",
    "activation_fee_50k": 0,
-   "reset_fee_50k": 104,
+   "reset_fee_50k": 115,
    "profit_target_50k": 3000,
    "max_loss_50k": 2000,
    "drawdown_type": "EOD trailing",
@@ -64,9 +64,9 @@
  "current_public_promo": {
   "code": "XMAS",
   "discount": "45% off",
-  "applies_to": "Elite Daily (December sale, 'all December long', no exact end date; XMAS also gives 50% off Ignite, up to 40% off Instant Sim Funding and buy 1 get 1 on Elite Access)",
+  "applies_to": "Elite Daily ($218 → $120 on 50K; part of a '12 Days of Christmas' calendar, December 7-22). XMAS also gives 50% off Ignite, up to 40% off Instant Sim Funded and buy 1 get 1 on Elite Access",
   "source_url": "https://www.toponefutures.com/coupon-code-pricing",
-  "seen": "2026-12-07"
+  "seen": "2026-12-14"
  },
  "affiliate_program": {
   "exists": null,
@@ -116,7 +116,7 @@
   "Daily loss limit: checkout offers 'Daily loss limit: None', but the Elite Daily V2 help article says a DLL applies in evaluation and funded.",
   "Max accounts: help center gives up to 38 active funded accounts in total (34 with 100K/150K Sim accounts); the per-household limit is in a separate article not read."
  ],
- "checked": "2026-12-07",
+ "checked": "2026-12-14",
  "link": "https://www.toponefutures.com/",
  "facets": {
   "market": "futures",

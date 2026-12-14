@@ -110,13 +110,12 @@
  "payout_methods": [],
  "path_to_live": "Firm markets itself as 'backed by a broker'; the program pages call funded accounts 'live accounts'. How funded trading is executed was not confirmed.",
  "current_public_promo": {
-  "code": "BLACK35",
-  "discount": "35% off",
-  "applies_to": "Black Friday sale, all programs except Instant Funding Lite; until 9 December 2026, 11:59 PM EST; up to three uses per trader",
-  "source_url": "https://fxify.com/",
-  "seen": "2026-12-07",
-  "black_friday": true,
-  "ends": "2026-12-09"
+  "code": "MERRY30",
+  "discount": "30% off plus a free 90% split add-on",
+  "applies_to": "Holiday sale, all programs except Instant Funding Lite; 'Expires: 31st December 2026'. New customers: ONESTEP35 gives 35% off the One Phase",
+  "source_url": "https://fxify.com/programs/",
+  "seen": "2026-12-14",
+  "ends": "2026-12-31"
  },
  "affiliate_program": {
   "exists": true,

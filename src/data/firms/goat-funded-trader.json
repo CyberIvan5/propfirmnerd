@@ -103,13 +103,11 @@
  ],
  "path_to_live": null,
  "current_public_promo": {
-  "code": "CYBERMONDAY50",
-  "discount": "Cyber Monday code (percentage not stated on the sale page)",
-  "applies_to": "1-Step, 2-Step GOAT, 2-Step PREMIUM and Instant accounts; per GOAT's sale calendar BLACKFRIDAY55 ran 23-29 Nov and CYBERMONDAY50 runs 30 Nov-6 Dec (each code works only during its own dates)",
-  "source_url": "https://www.goatfundedtrader.com/goat-funded-trader-black-friday",
-  "seen": "2026-11-30",
-  "ends": "2026-12-06",
-  "black_friday": true
+  "code": "XMAS50",
+  "discount": "50% off",
+  "applies_to": "1-Step and 2-Step accounts (Christmas promo, no end date shown). XMAS55 gives 55% off Instant; FIRSTGFT 55% off for new customers",
+  "source_url": "https://www.goatfundedtrader.com/",
+  "seen": "2026-12-14"
  },
  "affiliate_program": {
   "exists": true,
@@ -147,6 +145,11 @@
    "date": "2026-11",
    "change": "50K list prices at checkout: 2 Step GOAT $330 (was $308), 1 Step GOAT $247 (was $314); the homepage now features a limited-time '2 Step Promo' 100K account for $99 with its own rules",
    "source": "https://app.goatfundedtrader.com/checkout"
+  },
+  {
+   "date": "2026-12",
+   "change": "Goat Guard tightened for accounts bought on or after 2 December: triggers at 1% floating loss (was 2%), split falls 60% → 40% → 20%, fourth trigger breaches the account.",
+   "source": "https://help.goatfundedtrader.com/en/articles/13575348-2-step-goat-model"
   }
  ],
  "pros": [
@@ -158,7 +161,7 @@
  ],
  "cons": [
   "Trustpilot rating suspended for a guideline breach (fake reviews removed); 40% of 4,344 reviews are 1-star",
-  "Goat Guard: a 2% floating loss cuts split to 50%; second trigger closes account",
+  "Goat Guard: on accounts bought from 2 Dec 2026 a 1% floating loss cuts the split (60% → 40% → 20%); the fourth trigger breaches the account",
   "First two payouts capped (6% / $10,000) and $3,000 daily profit cap when funded",
   "3% processing fee on every payout; refund policy says fees are non-refundable except at 4th payout",
   "Frequent rule changes in 2026 (profitable days, daily DD, VPN ban)"

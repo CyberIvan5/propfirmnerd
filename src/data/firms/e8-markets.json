@@ -117,11 +117,11 @@
  ],
  "path_to_live": null,
  "current_public_promo": {
-  "code": "E8",
-  "discount": "15% off",
-  "applies_to": "First order; shown on every E8 One account size",
-  "source_url": "https://e8markets.com/e8-one",
-  "seen": "2026-11-25"
+  "code": "E8BF",
+  "discount": "30% off",
+  "applies_to": "E8 One and E8 Pro (Classic Markets), all purchases, listed with no expiry on E8's discount-code page; it is E8's Black Friday code (announced end 10 December) but still shown on 14 December. Code E8 now gives 25% off E8 Signature (futures) only",
+  "source_url": "https://e8markets.com/e8-markets-discount-code",
+  "seen": "2026-12-14"
  },
  "affiliate_program": {
   "exists": true,

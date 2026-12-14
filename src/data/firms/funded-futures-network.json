@@ -29,7 +29,7 @@
    "name": "MAX Standard",
    "steps": "1-step",
    "billing": "one-time",
-   "price_50k_list": 178,
+   "price_50k_list": 183,
    "price_50k_currency": "USD",
    "activation_fee_50k": 0,
    "reset_fee_50k": null,
@@ -83,7 +83,7 @@
   "discount": "50% off plus a free second account (buy 1 get 1)",
   "applies_to": "STEADY evaluations, new purchases; free account must be claimed within 45 days; no end date shown",
   "source_url": "https://steady.fundedfuturesnetwork.com/",
-  "seen": "2026-12-07"
+  "seen": "2026-12-14"
  },
  "affiliate_program": {
   "exists": null,
@@ -111,6 +111,11 @@
    "date": "2026-07-02",
    "change": "Max 5 active funded accounts; live split 90/10; Standard MAX sim split 80/20, STEADY 90/10",
    "source": "https://fundedfuturesnetwork.zendesk.com/hc/en-us/articles/46870384059291-Article-4-3-Sim-Funded-vs-Live-Funded-Accounts"
+  },
+  {
+   "date": "2026-12",
+   "change": "MAX Standard 50K list price now $183 (was $178).",
+   "source": "https://fundedfuturesnetwork.com/accounts"
   }
  ],
  "pros": [
@@ -224,11 +229,11 @@
   "No promo code published on any official page I could read (help center says codes are on the site banner/Discord); third-party coupon codes not recorded",
   "us_residents_accepted: US not on the restricted list and firm is US-based; no explicit statement"
  ],
- "checked": "2026-11-30",
+ "checked": "2026-12-14",
  "link": "https://fundedfuturesnetwork.com/",
  "facets": {
   "market": "futures",
-  "price50": 178,
+  "price50": 183,
   "monthly": false,
   "target50": 3000,
   "maxloss50": 2000,

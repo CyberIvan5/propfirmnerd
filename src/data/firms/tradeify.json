@@ -36,15 +36,15 @@
    "name": "Select (Evaluation -> Select Flex or Select Daily funded)",
    "steps": "1-step",
    "billing": "one-time",
-   "price_50k_list": 165,
+   "price_50k_list": 174,
    "price_50k_currency": "USD",
    "activation_fee_50k": 0,
-   "reset_fee_50k": 109,
+   "reset_fee_50k": 119,
    "profit_target_50k": 3000,
    "max_loss_50k": 2000,
    "drawdown_type": "EOD trailing (updates at end of day, enforced in real time). Funded: locks at $50,100 when EOD balance reaches $52,100 or on first payout request.",
    "daily_loss_limit_50k": null,
-   "consistency_rule": "Evaluation: no single day may be more than 40% of total profit (optional 50% add-on, priced $205 for 50K). Funded: none.",
+   "consistency_rule": "Evaluation: no single day may be more than 40% of total profit (a 30% version is $145 on 50K with 4 minimum days; optional 50% add-on, priced $216 for 50K). Funded: none.",
    "min_trading_days": 3,
    "max_contracts_50k": 4,
    "profit_split": "90/10",
@@ -84,8 +84,8 @@
     "150000": 229
    },
    "prices_by_size_ccy": "USD",
-   "prices_by_size_seen": "2026-11-10",
-   "prices_by_size_note": "Select: $109, $165, $265, $369 and $570 for 300K.",
+   "prices_by_size_seen": "2026-12-14",
+   "prices_by_size_note": "Select (40% consistency): $109, $174, $265, $369 and $570 for 300K. Select 30% version: $99, $145, $229, $319 (25K-150K).",
    "prices_by_size_source": "https://help.tradeify.co/en/articles/14369021-tradeify-pricing-reference"
   },
   {
@@ -125,7 +125,7 @@
   "discount": "30% off",
   "applies_to": "Homepage banner; the plans it covers are not stated. Ends 31 December, 11:59 PM EST",
   "source_url": "https://tradeify.co/",
-  "seen": "2026-12-07",
+  "seen": "2026-12-14",
   "ends": "2026-12-31"
  },
  "affiliate_program": {
@@ -149,6 +149,11 @@
    "date": "2026-09-01",
    "change": "Select 50K payout caps changed for new accounts: Flex cap $3,000 -> $2,500; Daily cap $1,000 -> $1,250.",
    "source": "https://help.tradeify.co/en/articles/12853966-select-flex-and-select-daily-payout-policies"
+  },
+  {
+   "date": "2026-12",
+   "change": "Select 50K evaluation now $174 (reset $119), was $165 (reset $109); new Select option with 30% consistency ($145 on 50K, 4 minimum days).",
+   "source": "https://help.tradeify.co/en/articles/14369021-tradeify-pricing-reference"
   }
  ],
  "pros": [
@@ -288,7 +293,7 @@
   "Lightning profit_target_50k left null because Lightning has no evaluation target; the $3,000 first-payout profit goal is in payout_rules_note.",
   "Growth funded DLL and contract limits in the funded stage are not stated in the Growth articles."
  ],
- "checked": "2026-11-16",
+ "checked": "2026-12-14",
  "link": "https://tradeify.co/",
  "facets": {
   "market": "futures",

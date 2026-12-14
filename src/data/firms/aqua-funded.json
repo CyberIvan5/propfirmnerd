@@ -115,11 +115,12 @@
  ],
  "path_to_live": null,
  "current_public_promo": {
-  "code": "CYBER",
-  "discount": "35% off",
-  "applies_to": "Every account (Cyber Monday offer; no end date shown for the code). New customers: WELCOME gives 50% off plus $100",
+  "code": "3YEAR",
+  "discount": "30% off",
+  "applies_to": "Every account (3rd Anniversary sale, 'Ends Mon, Dec 14'; more accounts get 35-40%). New customers: WELCOME gives 50% off plus $100",
   "source_url": "https://www.aquafunded.com/forex-funded-account",
-  "seen": "2026-12-07"
+  "seen": "2026-12-14",
+  "ends": "2026-12-14"
  },
  "affiliate_program": {
   "exists": true,

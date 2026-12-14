@@ -113,11 +113,11 @@
  ],
  "path_to_live": null,
  "current_public_promo": {
-  "code": "PRIME30",
-  "discount": "30% off the Prime challenge (FLEX30 gives 30% off Flex 1-Step)",
-  "applies_to": "Prime and Flex 1-Step challenges, per Blueberry's homepage (no discount shown on the 1-Step)",
-  "source_url": "https://blueberryfunded.com/",
-  "seen": "2026-12-07",
+  "code": "NOA35",
+  "discount": "35% off the Prime 2-Step challenge (FLEX30 gives 30% off Flex 1-Step)",
+  "applies_to": "Prime 2-Step ('Flash sale limited time', no end date shown); PRIME30 (30%) is also still shown. No discount shown on the 1-Step",
+  "source_url": "https://blueberryfunded.com/prime/",
+  "seen": "2026-12-14",
   "programs": [
    "Prime 2-Step",
    "Flex 1-Step"
