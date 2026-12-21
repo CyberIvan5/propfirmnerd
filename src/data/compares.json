@@ -24,7 +24,7 @@
   "a": "lucid-trading",
   "b": "tradeify",
   "blurb": "Two of the cheapest one-time 50K evaluations",
-  "verdict": "Lucid ($115 for LucidFlex) and Tradeify ($145 for Growth) are two of the cheapest one-time 50K evaluations we track, both with end-of-day drawdown and no activation fee. Lucid allows bots and has no consistency rule once funded on LucidFlex; Tradeify allows only your own non-HFT bots and adds a 35% rule to Growth payouts.",
+  "verdict": "Lucid ($115 for LucidFlex) and Tradeify ($136 for Growth Gauntlet) are two of the cheapest one-time 50K evaluations we track, both with end-of-day drawdown and no activation fee. Lucid allows bots and has no consistency rule once funded on LucidFlex; Tradeify allows only your own non-HFT bots and adds a 40% rule to Growth Gauntlet payouts, which stop after the fifth.",
   "body": "<h2>Which to pick</h2><p>Pick Lucid if you trade with your own automation or copiers. Pick Tradeify if you want a choice of payout styles (Select Flex or Select Daily). Lucid restricts more countries, so check that it serves yours.</p>"
  },
  {
@@ -56,8 +56,8 @@
   "b": "topstep",
   "blurb": "One-time fee vs monthly",
   "published": "2026-10-19",
-  "verdict": "Tradeify charges once ($145 for a 50K Growth evaluation, with no activation fee). Topstep charges $49 a month plus a $149 activation fee on its Standard path. If you pass in the first month, Topstep's Standard path costs $198 in total against $145 at Tradeify. Both use a $2,000 end-of-day trailing drawdown on 50K and pay 90%.",
-  "body": "<h2>Which to pick</h2><p>Pick Tradeify if you want a single payment, trade news (it has no news rule), or want an instant funded account (Lightning Funded). Pick Topstep if you prefer a low monthly entry. It also offers a $95-a-month path with no activation fee.</p><h2>Consistency rules</h2><p>Tradeify's Growth evaluation has no consistency rule, but every funded payout request must pass a 35% rule. Its Select evaluation limits any day to 40% of total profit. Topstep's Combine limits your best day to 55% of the profit target and raises the target if you go over. Its Standard funded account has no consistency rule.</p>"
+  "verdict": "Tradeify charges once ($136 for a 50K Growth Gauntlet evaluation, with no activation fee). Topstep charges $49 a month plus a $149 activation fee on its Standard path. If you pass in the first month, Topstep's Standard path costs $198 in total against $136 at Tradeify. Both use a $2,000 end-of-day trailing drawdown on 50K and pay 90%.",
+  "body": "<h2>Which to pick</h2><p>Pick Tradeify if you want a single payment, trade news (it has no news rule), or want an instant funded account (Lightning Funded). Pick Topstep if you prefer a low monthly entry. It also offers a $95-a-month path with no activation fee.</p><h2>Consistency rules</h2><p>Tradeify's Growth Gauntlet evaluation has no consistency rule, but every funded payout request must pass a 40% rule and the account closes after five payouts. Its Select evaluation limits any day to 40% of total profit. Topstep's Combine limits your best day to 55% of the profit target and raises the target if you go over. Its Standard funded account has no consistency rule.</p>"
  },
  {
   "a": "ftmo",
@@ -127,7 +127,7 @@
   "a": "alpha-futures",
   "b": "apex-trader-funding",
   "blurb": "Monthly with no activation fee vs one-time",
-  "verdict": "Alpha Futures' Standard plan costs $129 a month for 50K with no activation fee and an end-of-day drawdown that stops at the starting balance. Apex sells one-time evaluations with a choice of end-of-day or intraday drawdown, but did not show its current 50K prices when we checked. Both ban bots and full automation.",
+  "verdict": "Alpha Futures' Standard plan costs $149 a month for 50K with no activation fee and an end-of-day drawdown that stops at the starting balance. Apex sells one-time evaluations with a choice of end-of-day or intraday drawdown, but did not show its current 50K prices when we checked. Both ban bots and full automation.",
   "body": "<h2>Which to pick</h2><p>Pick Alpha Futures for no activation fee and up to 4 payouts a month, each after 5 winning days of $200 or more ($500 minimum, $3,000 maximum on 50K Standard). Pick Apex if you want no consistency rule in the evaluation. Its funded account pays $1,500 rising to $3,000 per request, but closes after six payouts.</p><h2>Rules that trip people up</h2><p>Alpha Futures' Standard plan has a 50% consistency rule in the evaluation and 40% once qualified. On Standard, Zero and Direct qualified accounts it bans orders from 2 minutes before to 2 minutes after red-folder news. Apex allows news trading as part of a normal strategy. Alpha closes every position by 4:20 PM ET.</p>",
   "published": "2026-11-10"
  },

@@ -115,12 +115,12 @@
  ],
  "path_to_live": null,
  "current_public_promo": {
-  "code": "3YEAR",
-  "discount": "30% off",
-  "applies_to": "Every account (3rd Anniversary sale, 'Ends Mon, Dec 14'; more accounts get 35-40%). New customers: WELCOME gives 50% off plus $100",
+  "code": "XMAS",
+  "discount": "35% off",
+  "applies_to": "Every account (Christmas sale, \"Ends Sat, Dec 26\"). New customers: WELCOME gives 50% off plus $100",
   "source_url": "https://www.aquafunded.com/forex-funded-account",
-  "seen": "2026-12-14",
-  "ends": "2026-12-14"
+  "seen": "2026-12-21",
+  "ends": "2026-12-26"
  },
  "affiliate_program": {
   "exists": true,

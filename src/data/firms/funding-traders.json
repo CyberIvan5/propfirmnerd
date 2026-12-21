@@ -56,7 +56,7 @@
     "200000": 1250
    },
    "prices_by_size_ccy": "USD",
-   "prices_by_size_seen": "2026-11-10",
+   "prices_by_size_seen": "2026-12-21",
    "prices_by_size_note": "The homepage shows each price with a 50% lower figure next to it.",
    "prices_by_size_source": "https://fundingtraders.com/"
   },
@@ -115,9 +115,9 @@
  "current_public_promo": {
   "code": "WINTER",
   "discount": "50% off plus a free matching account",
-  "applies_to": "Challenges (winter buy 1 get 1; Funding Traders gives two different end dates, 13 December and 4 January, and the banner was still live on 14 December). Only WINTER is listed on the promotions page",
+  "applies_to": "Challenges (winter buy 1 get 1). The promotions page says both 13 December and 4 January as the end date; the banner was still live on 21 December",
   "source_url": "https://fundingtraders.com/help/en/articles/13134581-promotions",
-  "seen": "2026-12-14"
+  "seen": "2026-12-21"
  },
  "affiliate_program": {
   "exists": true,
@@ -269,7 +269,7 @@
   "Promo codes vary over time (on 2026-11-01 the homepage showed HALLOWIN 70% off and TRYFT 50% off a first challenge); accounts covered and expiry not stated",
   "max_contracts: not applicable (CFD lots); Instant capped at 20 lots per trade per Terms"
  ],
- "checked": "2026-12-14",
+ "checked": "2026-12-21",
  "link": "https://fundingtraders.com/?ref=kvc14370673&promo=kvc14370673",
  "facets": {
   "market": "forex",

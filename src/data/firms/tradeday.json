@@ -65,7 +65,7 @@
     "150000": 398
    },
    "prices_by_size_ccy": "USD",
-   "prices_by_size_seen": "2026-11-16",
+   "prices_by_size_seen": "2026-12-21",
    "prices_by_size_note": "One-time prices for the intraday drawdown option, before the current sale.",
    "prices_by_size_monthly": false,
    "prices_by_size_source": "https://www.tradeday.com/"
@@ -107,7 +107,7 @@
   "discount": "60% off",
   "applies_to": "Evaluations, plus no activation fee (sale extended; the countdown on TradeDay's homepage runs to about 1 January 2027)",
   "source_url": "https://www.tradeday.com/",
-  "seen": "2026-12-14",
+  "seen": "2026-12-21",
   "ends": "2027-01-01",
   "ends_approx": true
  },
@@ -255,7 +255,7 @@
   "Weekend holding is not addressed explicitly; it is inferred from the 'flat before the daily close' rule",
   "Help-center 'modified' dates show no year"
  ],
- "checked": "2026-12-14",
+ "checked": "2026-12-21",
  "link": "https://www.tradeday.com/",
  "facets": {
   "market": "futures",

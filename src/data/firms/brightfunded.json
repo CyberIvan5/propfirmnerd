@@ -56,7 +56,7 @@
     "200000": 947
    },
    "prices_by_size_ccy": "EUR",
-   "prices_by_size_seen": "2026-11-10",
+   "prices_by_size_seen": "2026-12-21",
    "prices_by_size_source": "https://brightfunded.com/cfds/2-step-bright"
   },
   {
@@ -96,7 +96,7 @@
   "discount": "30% off",
   "applies_to": "CFD plans (holiday offer: '30% Off + 15% Evaluation Profit Reward'; no end date shown). Futures: same code BRIGHTMAS, 45% off",
   "source_url": "https://brightfunded.com/",
-  "seen": "2026-12-14"
+  "seen": "2026-12-21"
  },
  "affiliate_program": {
   "exists": true,

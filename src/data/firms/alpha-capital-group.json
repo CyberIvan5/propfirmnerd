@@ -119,9 +119,10 @@
  "current_public_promo": {
   "code": "ALPHA20",
   "discount": "20% off",
-  "applies_to": "All accounts, per the banner on Alpha Capital's homepage (checkout suggests FUNDED40 on Alpha Direct)",
-  "source_url": "https://alphacapitalgroup.uk/",
-  "seen": "2026-12-14"
+  "applies_to": "All accounts, until 31 December 2026. On Alpha Direct, FUNDED40 gives 40% off (same dates)",
+  "source_url": "https://alphacapitalgroup.uk/alpha-capital-discount-codes",
+  "seen": "2026-12-21",
+  "ends": "2026-12-31"
  },
  "affiliate_program": {
   "exists": null,

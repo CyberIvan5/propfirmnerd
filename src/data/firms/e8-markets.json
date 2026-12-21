@@ -59,7 +59,7 @@
     "200000": 798
    },
    "prices_by_size_ccy": "USD",
-   "prices_by_size_seen": "2026-11-10",
+   "prices_by_size_seen": "2026-12-21",
    "prices_by_size_note": "Default configuration (6% drawdown); E8 One is configurable at checkout and the price changes with the options.",
    "prices_by_size_source": "https://e8markets.com/e8-one"
   },
@@ -117,11 +117,12 @@
  ],
  "path_to_live": null,
  "current_public_promo": {
-  "code": "E8BF",
-  "discount": "30% off",
-  "applies_to": "E8 One and E8 Pro (Classic Markets), all purchases, listed with no expiry on E8's discount-code page; it is E8's Black Friday code (announced end 10 December) but still shown on 14 December. Code E8 now gives 25% off E8 Signature (futures) only",
+  "code": "SANTA",
+  "discount": "35% off",
+  "applies_to": "E8 One and E8 Pro (Classic Markets), all purchases, until 31 December 2026. SANTA gives 15% off E8 Classic. Code E8 gives 25% off E8 Signature (futures)",
   "source_url": "https://e8markets.com/e8-markets-discount-code",
-  "seen": "2026-12-14"
+  "seen": "2026-12-21",
+  "ends": "2026-12-31"
  },
  "affiliate_program": {
   "exists": true,

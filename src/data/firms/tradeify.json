@@ -50,43 +50,43 @@
    "profit_split": "90/10",
    "payout_frequency": "Select Flex: every 5 winning days ($150+ each). Select Daily: daily eligibility.",
    "payout_rules_note": "50K funded, minimum payout $250. Flex: up to 50% of profits, capped at $2,500 per payout (accounts bought after Sep 1, 2026; $3,000 before), no DLL, no buffer. Daily: up to 2x profit since last payout, capped at $1,250 (after Sep 1, 2026; $1,000 before), $1,000 DLL, $2,100 buffer. Funded contracts start at 2 minis, scale to 3 at $1,500 and 4 at $2,000 EOD profit. Must be net positive for the cycle. The Flex/Daily choice is permanent per account.",
-   "notes": "No DLL during the evaluation. 50K accounts bought before the new dashboard keep a $2,500 profit target. Select 300K ($570, no resets) is now a permanent plan, no longer a limited release."
-  },
-  {
-   "name": "Growth (Evaluation -> Growth Sim Funded)",
-   "steps": "1-step",
-   "billing": "one-time",
-   "price_50k_list": 145,
-   "price_50k_currency": "USD",
-   "activation_fee_50k": 0,
-   "reset_fee_50k": 95,
-   "profit_target_50k": 3000,
-   "max_loss_50k": 2000,
-   "drawdown_type": "EOD trailing (enforced in real time against net liquidation value); funded locks at $50,100",
-   "daily_loss_limit_50k": 1250,
-   "consistency_rule": "None in evaluation; 35% consistency rule on every funded payout request",
-   "min_trading_days": 1,
-   "max_contracts_50k": 4,
-   "profit_split": "90/10",
-   "payout_frequency": "When eligible: at least 5 trading days with $150+ profit since the last payout",
-   "payout_rules_note": "50K funded (bought on/after Sep 12, 2025): balance must be at least $53,000; minimum payout $500; max per request $1,500 / $2,000 / $2,500 / $3,000 (payout 4 onward). Paid in 24-48 hours.",
-   "notes": "DLL of $1,250 is a soft breach (stops trading for the day, does not fail). 50K accounts bought before Sep 12, 2025 allowed 5 contracts.",
+   "notes": "No DLL during the evaluation. 50K accounts bought before the new dashboard keep a $2,500 profit target. Select 300K ($570, no resets) is now a permanent plan, no longer a limited release.",
    "prices_by_size": {
-    "25000": 99,
-    "50000": 145,
-    "100000": 255,
+    "25000": 109,
+    "50000": 174,
+    "100000": 265,
     "150000": 369
    },
    "resets_by_size": {
-    "25000": 60,
-    "50000": 95,
+    "25000": 75,
+    "50000": 119,
     "100000": 169,
-    "150000": 229
+    "150000": 239
    },
    "prices_by_size_ccy": "USD",
-   "prices_by_size_seen": "2026-12-14",
-   "prices_by_size_note": "Select (40% consistency): $109, $174, $265, $369 and $570 for 300K. Select 30% version: $99, $145, $229, $319 (25K-150K).",
+   "prices_by_size_seen": "2026-12-21",
+   "prices_by_size_note": "Select with the 40% consistency rule; 300K costs $570 (no resets). Select 30% version: $99, $145, $229, $319 (25K-150K).",
    "prices_by_size_source": "https://help.tradeify.co/en/articles/14369021-tradeify-pricing-reference"
+  },
+  {
+   "name": "Growth Gauntlet (Evaluation -> funded, up to 5 payouts)",
+   "steps": "1-step",
+   "billing": "one-time",
+   "price_50k_list": 136,
+   "price_50k_currency": "USD",
+   "activation_fee_50k": 0,
+   "reset_fee_50k": null,
+   "profit_target_50k": 3000,
+   "max_loss_50k": 2000,
+   "drawdown_type": "EOD trailing (enforced in real time against net liquidation value); once funded it locks at $50,100 when the end-of-day balance reaches $52,100 or on a payout request",
+   "daily_loss_limit_50k": 1250,
+   "consistency_rule": "None in evaluation; 40% on each funded payout request (biggest day vs profit since the last payout)",
+   "min_trading_days": 1,
+   "max_contracts_50k": 4,
+   "profit_split": "90/10",
+   "payout_frequency": "Up to 5 payouts per account; the account closes when the 5th is approved",
+   "payout_rules_note": "50K funded: balance must be at least $53,000; minimum payout $500; maximum $1,500 per payout (flat), $7,500 in total. One of Tradeify's help articles says payouts come every 3 days; its FAQ states no fixed schedule.",
+   "notes": "Replaces the Growth plan, which Tradeify no longer sells; existing Growth accounts keep their old rules (35% payout consistency, caps rising from $1,500 to $3,000, no limit on payouts). List price $136, $95 with the current 30% promo. No resets: a failed evaluation means buying a new one. The $1,250 daily loss limit is a soft breach and rises to $2,000 once the funded balance reaches $53,000."
   },
   {
    "name": "Lightning Funded (instant funding)",
@@ -123,9 +123,9 @@
  "current_public_promo": {
   "code": "DEC",
   "discount": "30% off",
-  "applies_to": "Homepage banner; the plans it covers are not stated. Ends 31 December, 11:59 PM EST",
+  "applies_to": "Homepage banner; the Growth Gauntlet 50K drops from $136 to $95 with it. Ends 31 December, 11:59 PM EST",
   "source_url": "https://tradeify.co/",
-  "seen": "2026-12-14",
+  "seen": "2026-12-21",
   "ends": "2026-12-31"
  },
  "affiliate_program": {
@@ -154,17 +154,23 @@
    "date": "2026-12",
    "change": "Select 50K evaluation now $174 (reset $119), was $165 (reset $109); new Select option with 30% consistency ($145 on 50K, 4 minimum days).",
    "source": "https://help.tradeify.co/en/articles/14369021-tradeify-pricing-reference"
+  },
+  {
+   "date": "2026-12",
+   "change": "Growth plan no longer sold; the Growth Gauntlet replaces it for new purchases: $136 list on 50K, 40% payout consistency (was 35%), $1,500 flat payout cap, at most 5 payouts, no resets. Existing Growth accounts keep their rules.",
+   "source": "https://help.tradeify.co/en/articles/13252431-select-vs-growth-gauntlet-choosing-your-evaluation-type"
   }
  ],
  "pros": [
   "One-time purchase with no activation fees on any plan.",
-  "Low 50K entry: Growth $145, Select $165 (list).",
+  "Low 50K entry: Growth Gauntlet $136, Select $174 (list).",
   "No consistency rule in Select funded accounts and no DLL in the Select evaluation or Select Flex funded account.",
   "News trading is explicitly allowed; personal (non-HFT) bots allowed.",
   "Wide platform choice across Tradovate and Rithmic."
  ],
  "cons": [
-  "Per-payout caps on 50K ($1,250-$3,000 depending on plan and payout number).",
+  "Per-payout caps on 50K ($1,250-$2,500 depending on plan and payout number).",
+  "The Growth Gauntlet account closes after its 5th payout ($7,500 in total on 50K) and has no resets.",
   "Live (Elite) split is 80/20, lower than the 90/10 in sim funded.",
   "Funded payouts require more than 50% of trades and profit from positions held over 10 seconds.",
   "Long restricted-country list (about 65), including several Balkan countries.",
@@ -283,6 +289,14 @@
   {
    "url": "https://intercom.help/tradeify/en/articles/12268494-common-faqs",
    "supports": "5 funded accounts per household"
+  },
+  {
+   "url": "https://help.tradeify.co/en/articles/19080820-growth-gauntlet-faq",
+   "supports": "Growth Gauntlet 50K price, rules, payout caps"
+  },
+  {
+   "url": "https://help.tradeify.co/en/articles/13252431-select-vs-growth-gauntlet-choosing-your-evaluation-type",
+   "supports": "Growth no longer sold, Growth Gauntlet replaces it"
   }
  ],
  "uncertain": [
@@ -291,13 +305,13 @@
   "Homepage price cards show $359 and $251 for every size with placeholder text; prices recorded are from the help-center Pricing Reference ('Updated this week').",
   "Copy trading between a trader's own accounts: not addressed directly; compliance FAQ lists 'prohibited trade-copying'.",
   "Lightning profit_target_50k left null because Lightning has no evaluation target; the $3,000 first-payout profit goal is in payout_rules_note.",
-  "Growth funded DLL and contract limits in the funded stage are not stated in the Growth articles."
+  "Growth Gauntlet prices: the FAQ gives $136 list and $95 after the 30% promo for 50K; the pricing reference shows only $95 for 50K (10K $32, 25K $62, 100K $170, 150K $269) without saying whether that is the promo price. Only the 50K list price is recorded."
  ],
- "checked": "2026-12-14",
+ "checked": "2026-12-21",
  "link": "https://tradeify.co/",
  "facets": {
   "market": "futures",
-  "price50": 145,
+  "price50": 136,
   "monthly": false,
   "target50": 3000,
   "maxloss50": 2000,
@@ -305,7 +319,7 @@
   "consistency_eval": false,
   "consistency_funded": true,
   "split": "90%",
-  "payouts": "After 5 days of $150+",
+  "payouts": "Up to 5 payouts per account",
   "news": "allowed",
   "ea": "Restricted",
   "us": true,

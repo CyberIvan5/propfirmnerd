@@ -32,10 +32,10 @@
    "name": "Standard",
    "steps": "1-step",
    "billing": "monthly",
-   "price_50k_list": 129,
+   "price_50k_list": 149,
    "price_50k_currency": "USD",
    "activation_fee_50k": 0,
-   "reset_fee_50k": 109,
+   "reset_fee_50k": 129,
    "profit_target_50k": 3000,
    "max_loss_50k": 2000,
    "drawdown_type": "EOD trailing (from highest end-of-day balance), stops trailing at starting balance",
@@ -48,17 +48,17 @@
    "payout_rules_note": "Min $500, max $3,000 per request (50K); up to 50% of account profit per request; MLL does not reset to $0 after payout. Terms say payments typically processed within 3 business days (up to 14 with extra verification).",
    "notes": "Qualified 50K has a $1,000 Daily Loss Guard (soft lock until next session). Evaluation rebills monthly until passed or cancelled. Alpha also sells a no-evaluation 'Direct' account (50K: $519 one-time, $2,000 MLL, $1,000 daily loss guard, 20% consistency, withdrawal targets $3,000 then $2,000, max $2,000 per withdrawal, 90% split).",
    "prices_by_size": {
-    "50000": 129,
-    "100000": 239,
+    "50000": 149,
+    "100000": 249,
     "150000": 349
    },
    "resets_by_size": {
-    "50000": 109,
-    "100000": 199,
-    "150000": 289
+    "50000": 129,
+    "100000": 209,
+    "150000": 299
    },
    "prices_by_size_ccy": "USD",
-   "prices_by_size_seen": "2026-11-10",
+   "prices_by_size_seen": "2026-12-21",
    "prices_by_size_monthly": true,
    "prices_by_size_source": "https://help.alpha-futures.com/en/articles/11632512-standard-account-overview"
   },
@@ -122,7 +122,7 @@
   "discount": "50% off",
   "applies_to": "Standard, Advanced and Direct accounts, evaluation fees only, 4-31 December 2026 (ALPHA40: 40% off Zero accounts, same dates)",
   "source_url": "https://alpha-futures.com/alpha-futures-discount-codes",
-  "seen": "2026-12-14",
+  "seen": "2026-12-21",
   "ends": "2026-12-31"
  },
  "affiliate_program": {
@@ -161,6 +161,11 @@
    "date": "2026-11",
    "change": "Zero 50K evaluation price is now $169/month (was $139)",
    "source": "https://help.alpha-futures.com/en/articles/11771813-zero-account-overview"
+  },
+  {
+   "date": "2026-12",
+   "change": "Standard 50K evaluation now $149 a month (was $129) and its reset $129 (was $109); 100K $249 (was $239)",
+   "source": "https://help.alpha-futures.com/en/articles/11632512-standard-account-overview"
   }
  ],
  "pros": [
@@ -282,21 +287,26 @@
   {
    "url": "https://help.alpha-futures.com/en/articles/9492025-scaling-plan",
    "supports": "contract scaling plan"
+  },
+  {
+   "url": "https://alpha-futures.com/how-it-works",
+   "supports": "prices, targets, max loss and resets for all plans"
   }
  ],
  "uncertain": [
-  "Reset fee values are from the homepage pricing table; the Terms say resets cost the same as the monthly fee, which conflicts (e.g. Standard 50K $129/month vs $109 reset). Verify at checkout.",
+  "Reset fee values are from the homepage pricing table; the Terms say resets cost the same as the monthly fee, which conflicts (e.g. Standard 50K $149/month vs $129 reset). Verify at checkout.",
   "us_residents_accepted: the US is not on the restricted list and the help center does not exclude it, but no page states it explicitly",
   "Payout timing conflicts: Terms Schedule 4 says 'bi-weekly or on demand' while the payout policy says up to 4 times per month after 5 winning days; homepage FAQ says Standard payouts paid within 5 business days, Terms say typically 3 business days",
   "Exact dates of July 2026 payout-frequency and Daily Loss Guard changes are from a secondary tracker (propfirmmap)",
   "Terms list a London notices address (10 Lower Thames Street) different from the Harpenden registered office",
-  "Trustpilot shows location 'United States' although the company is UK-registered"
+  "Trustpilot shows location 'United States' although the company is UK-registered",
+  "Standard 100K evaluation reset: the help center says $209, the How It Works page says $219; the help center figure is used."
  ],
- "checked": "2026-12-14",
+ "checked": "2026-12-21",
  "link": "https://alpha-futures.com/",
  "facets": {
   "market": "futures",
-  "price50": 129,
+  "price50": 149,
   "monthly": true,
   "target50": 3000,
   "maxloss50": 2000,

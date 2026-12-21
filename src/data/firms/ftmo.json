@@ -115,6 +115,11 @@
    "date": "2026-10-12",
    "change": "1-Step: Consistency rule (best day at most 50% of total profit) replaces the Best Day Rule for new orders and merged accounts",
    "source": "https://ftmo.com/en/blog/trading-updates/trading-update-8-oct-2026/"
+  },
+  {
+   "date": "2026-12-17",
+   "change": "2-Step Swing accounts bought from 17 December 2026 in selected countries: Verification target 6% and max daily loss 3% (the standard 2-Step stays at 5% and 5%)",
+   "source": "https://ftmo.com/en/trading-objectives/"
   }
  ],
  "pros": [

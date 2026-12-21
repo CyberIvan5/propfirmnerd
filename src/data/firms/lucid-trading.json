@@ -104,11 +104,11 @@
  ],
  "path_to_live": "Traders enter the live review pool after the final (5th) payout on Flex/Pro/Direct, or via other triggers (large lifetime payouts, LucidDaily max daily profit); moves are at Lucid's discretion. Live accounts start at $0 with daily payouts, EOD drawdown ($2,000 on 50K), no DLL and no consistency rule; a cash-out option equals 50% of the live starting balance (90/10).",
  "current_public_promo": {
-  "code": null,
-  "discount": null,
-  "applies_to": null,
-  "source_url": null,
-  "seen": "2026-10-16"
+  "code": "VAULT",
+  "discount": "Best available discount (amount not stated)",
+  "applies_to": "Shown on Lucid's homepage as \"For the best deal use code: VAULT\"; no percentage, plans or end date given",
+  "source_url": "https://lucidtrading.com/",
+  "seen": "2026-12-21"
  },
  "affiliate_program": {
   "exists": true,
