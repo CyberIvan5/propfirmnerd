@@ -118,11 +118,11 @@
  ],
  "path_to_live": null,
  "current_public_promo": {
-  "code": "DECEMBER",
+  "code": "XMAS",
   "discount": "40% off",
-  "applies_to": "All accounts, CFDs & Futures ('Save 40% with code DECEMBER'); no end date shown. Multi-account bundles get extra discounts on the 2nd-5th account",
-  "source_url": "https://checkout.blueguardian.com/",
-  "seen": "2026-12-21"
+  "applies_to": "Futures & CFDs (homepage banner \"40% OFF + 5TH ACCOUNT FREE\": buy 4 futures accounts, get the 5th free); no end date shown. Replaces the code DECEMBER",
+  "source_url": "https://blueguardian.com/",
+  "seen": "2026-12-28"
  },
  "affiliate_program": {
   "exists": true,

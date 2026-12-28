@@ -113,11 +113,11 @@
  ],
  "path_to_live": null,
  "current_public_promo": {
-  "code": "WINTER",
-  "discount": "50% off plus a free matching account",
-  "applies_to": "Challenges (winter buy 1 get 1). The promotions page says both 13 December and 4 January as the end date; the banner was still live on 21 December",
-  "source_url": "https://fundingtraders.com/help/en/articles/13134581-promotions",
-  "seen": "2026-12-21"
+  "code": "TRYFT",
+  "discount": "50% off",
+  "applies_to": "First challenge only (homepage: \"Your First Challenge Half the Price - 50% OFF. Use code TRYFT at checkout\"). The WINTER code is gone, and the XMAS sale (75% off) ended 27 December at 8 PM EST",
+  "source_url": "https://fundingtraders.com/",
+  "seen": "2026-12-28"
  },
  "affiliate_program": {
   "exists": true,

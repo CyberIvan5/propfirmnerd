@@ -87,7 +87,7 @@
    "name": "E8 Signature",
    "steps": "1-step",
    "billing": "one-time",
-   "price_50k_list": 160,
+   "price_50k_list": 170,
    "price_50k_currency": "USD",
    "activation_fee_50k": 0,
    "reset_fee_50k": null,
@@ -99,7 +99,7 @@
    "min_trading_days": null,
    "max_contracts_50k": null,
    "profit_split": "80%",
-   "payout_frequency": "On demand after 5 profitable days",
+   "payout_frequency": "On demand; 5 profitable days (0.3%+ of the account) needed between payouts, not before the first",
    "payout_rules_note": null,
    "notes": null
   }
@@ -121,7 +121,7 @@
   "discount": "35% off",
   "applies_to": "E8 One and E8 Pro (Classic Markets), all purchases, until 31 December 2026. SANTA gives 15% off E8 Classic. Code E8 gives 25% off E8 Signature (futures)",
   "source_url": "https://e8markets.com/e8-markets-discount-code",
-  "seen": "2026-12-21",
+  "seen": "2026-12-28",
   "ends": "2026-12-31"
  },
  "affiliate_program": {
@@ -150,6 +150,11 @@
    "date": "2026-10",
    "change": "E8 Pro 50K list price shown as $228 (was $218); 8% profit target ($4,000) and 8% static drawdown ($4,000)",
    "source": "https://e8markets.com/e8-pro"
+  },
+  {
+   "date": "2026-12",
+   "change": "E8 Signature 50K list price raised from $160 to $170 (25K $120, 100K $280, 150K $450)",
+   "source": "https://e8futures.com/e8-signature-futures"
   }
  ],
  "pros": [
@@ -291,7 +296,7 @@
   "path_to_live: Terms say all accounts are simulated; no live-account path described.",
   "Affiliate commission not published."
  ],
- "checked": "2026-11-12",
+ "checked": "2026-12-28",
  "link": "https://e8markets.com/",
  "facets": {
   "market": "multi",

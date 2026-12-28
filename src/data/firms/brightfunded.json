@@ -56,7 +56,7 @@
     "200000": 947
    },
    "prices_by_size_ccy": "EUR",
-   "prices_by_size_seen": "2026-12-21",
+   "prices_by_size_seen": "2026-12-28",
    "prices_by_size_source": "https://brightfunded.com/cfds/2-step-bright"
   },
   {
@@ -92,11 +92,11 @@
  ],
  "path_to_live": null,
  "current_public_promo": {
-  "code": "BRIGHTMAS",
-  "discount": "30% off",
-  "applies_to": "CFD plans (holiday offer: '30% Off + 15% Evaluation Profit Reward'; no end date shown). Futures: same code BRIGHTMAS, 45% off",
+  "code": "XMAS35",
+  "discount": "35% off",
+  "applies_to": "CFD plans (\"Christmas Flash 35% Off + Free Account Upon Payout\"; no end date shown). Futures: code BRIGHTMAS, 45% off",
   "source_url": "https://brightfunded.com/",
-  "seen": "2026-12-21"
+  "seen": "2026-12-28"
  },
  "affiliate_program": {
   "exists": true,

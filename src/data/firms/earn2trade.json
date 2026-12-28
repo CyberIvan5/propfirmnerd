@@ -42,7 +42,7 @@
   {
    "name": "Trader Career Path (TCP50)",
    "steps": "1-step",
-   "billing": "monthly",
+   "billing": "one-time",
    "price_50k_list": 190,
    "price_50k_currency": "USD",
    "activation_fee_50k": 139,
@@ -57,12 +57,12 @@
    "profit_split": "Per withdrawal: 50% if the withdrawal is under $2,250, 80% if it is $2,250 or more",
    "payout_frequency": "weekly (processed on Wednesdays; request by email by 2:00 PM CT the preceding Friday)",
    "payout_rules_note": "Minimum net withdrawal $100; for subscriptions bought from 2 Nov 2026, 5 profitable trading days of $150+ each are needed before every withdrawal request (LiveSim and Live); no buffer requirement. $139 activation fee (LiveSim, non-professional CME status) is deducted from the first withdrawal; Live accounts have no activation fee but pay market data of $140/month/exchange (Rithmic) or $156 (NinjaTrader). LiveSim max cumulative withdrawal on TCP50 is $3,000, after which the trader is moved to a Live account. Growth plan: hitting the $3,000 goal and withdrawing moves the trader to a $100K Live account, and so on up to $400K (TCP400 has a fixed 60/40 split).",
-   "notes": "Sold in 25K/50K/100K starting sizes (TCP25 $150/mo, TCP100 per help center price list). 50K price seen on the /non-us product page. Free reset after every monthly rebill (from the first rebill). Fixed limit of 4 contracts / 40 micros on 50K for subscriptions bought from 2 Nov 2026 (the progression ladder was retired; older subscriptions keep the old rules). Positions must be closed by 3:50 PM CT. Up to 5 concurrent evaluations; up to 3 funded accounts, only 1 of them Live."
+   "notes": "Sold in 25K/50K/100K starting sizes (TCP25 $150, TCP100 $350, one-time). 50K price seen on the /non-us product page. One-time payment with 60 calendar days to pass; a reset restarts the 60 days and costs $5 less than the price paid. Fixed limit of 4 contracts / 40 micros on 50K for subscriptions bought from 2 Nov 2026 (the progression ladder was retired; older subscriptions keep the old rules). Positions must be closed by 3:50 PM CT. Up to 5 concurrent evaluations; up to 3 funded accounts, only 1 of them Live."
   },
   {
    "name": "Gauntlet Mini (GAU50)",
    "steps": "1-step",
-   "billing": "monthly",
+   "billing": "one-time",
    "price_50k_list": 170,
    "price_50k_currency": "USD",
    "activation_fee_50k": 139,
@@ -98,7 +98,7 @@
   "discount": "50% off",
   "applies_to": "Trader Career Path and Gauntlet Mini (40% off the new one-time Access accounts); no end date shown",
   "source_url": "https://www.earn2trade.com/",
-  "seen": "2026-12-21"
+  "seen": "2026-12-28"
  },
  "affiliate_program": {
   "exists": true,
@@ -116,6 +116,11 @@
    "date": "2026-11",
    "change": "Progression Ladder retired for subscriptions bought from 2 Nov 2026: fixed 4 contracts / 40 micros on 50K; funded traders now need 5 profitable days of $150+ (50K) before each withdrawal",
    "source": "https://www.earn2trade.com/blog/earn2trade-rule-updates-november-2026"
+  },
+  {
+   "date": "2026-12",
+   "change": "Trader Career Path and Gauntlet Mini switched from monthly subscriptions to one-time payments with 60 calendar days to pass (TCP50 still $190, GAU50 $170 list)",
+   "source": "https://www.earn2trade.com/trader-career-path"
   }
  ],
  "pros": [
@@ -126,12 +131,12 @@
  ],
  "cons": [
   "Funded split is only 50% on any withdrawal under $2,250 (50K); 80% needs a larger single withdrawal",
-  "Evaluations are monthly subscriptions ($190 TCP50, $170 GAU50 list) that renew until cancelled",
+  "Evaluations are one-time payments ($190 TCP50, $170 GAU50 list) with 60 days to pass; resets cost almost as much as a new evaluation",
   "Live accounts use an intraday trailing drawdown and carry monthly data fees ($140/exchange on Rithmic)",
   "No overnight holding in evaluations (flat by 3:50 PM CT); trade copiers banned",
   "Firm-published 2025 pass rate was 8.89%, and only about 18% of funded accounts had a withdrawal"
  ],
- "best_for": "Futures day traders who want a path from a monthly-billed evaluation to a real Live brokerage account, with a scaling plan up to $400K and no minimum trading days.",
+ "best_for": "Futures day traders who want a path from a one-time evaluation to a real Live brokerage account, with a scaling plan up to $400K and no minimum trading days.",
  "sources": [
   {
    "url": "https://www.earn2trade.com/",
@@ -260,6 +265,10 @@
   {
    "url": "https://www.earn2trade.com/non-us/purchase",
    "supports": "TCP and Gauntlet Mini monthly prices, $100 reset price, 50K evaluation rules"
+  },
+  {
+   "url": "https://www.earn2trade.com/trader-career-path",
+   "supports": "TCP one-time pricing ($150/$190/$350), 60 days to pass, reset at $5 below the price paid (checked 2026-12-28)"
   }
  ],
  "uncertain": [
@@ -274,7 +283,7 @@
  "facets": {
   "market": "futures",
   "price50": 190,
-  "monthly": true,
+  "monthly": false,
   "target50": 3000,
   "maxloss50": 2000,
   "dd": "mixed",
